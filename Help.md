@@ -24,7 +24,7 @@
 ## **~Melons**
 > Some stupid Façade reference my brother told me to add.
 
-## **@\<Mention\> the bot**
+## **@\<Mention the bot\>**
 > @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
 
 ## **~Ping**
