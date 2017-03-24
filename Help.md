@@ -1,7 +1,6 @@
 **~Explain <Body>**
-> Testest
-
 ##### Aliases: ~Define
+> Testest
 
 **>misc**
 > Display the help for misc. commands.
