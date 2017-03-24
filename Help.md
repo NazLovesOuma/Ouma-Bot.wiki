@@ -12,19 +12,19 @@
 ## **~Botinfo**
 > ~Botinfo does not help anyone or serve an actual functionality other than crediting creators and *who* Ouma Kokichi is.
 
-## **~love**
+## **~Love**
 > ~Love generates one of a growing list of lines I made in an array. As of 3-24-17, there are currently only 10. All quotes include an @Mention to the original sender. 
 
 ## **~Hug**
 > Gives the sender a hug to lighten their day. Currently, he cannot hug someone other than the original sender.
 
-## **~Osu**
+## **~osu**
 > In the works..
 
 ## **~Melons**
 > Some stupid Façade reference my brother told me to add.
 
-## **@Mention the bot**
+## **@\<Mention\> the bot**
 > @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
 
 ## **~Ping**
