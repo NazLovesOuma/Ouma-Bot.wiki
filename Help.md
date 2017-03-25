@@ -36,3 +36,7 @@
 
 ## **~8ball**
 > Send him an ~8ball and a burning question of yours, and he will give you one of many randomized 8ball responses. 
+
+## **~Avatar**
+##### Aliases: ~Pfp
+> Displays the user's *current* profile picture.
