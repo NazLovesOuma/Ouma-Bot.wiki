@@ -52,3 +52,18 @@
 
  ## **~Trivia**
 > Displays a random trivial fact from a trivia website. 
+
+ ## **~Leaderboard**
+> Leader board is based on characters typed by user.
+
+ ## **~Mute**
+> Mutes a user for you.
+
+ ## **~Seemuted**
+> Displays all muted users.
+ 
+## **~Level**
+> Displays current level in guild. Tracked by characters typed by user. Also gives number of how many people on same level. Example: "@NazLovesOuma, you are level 24. 8 other users are level 24."
+
+ ## **~Music**
+> Plays selected music from your queue. Compatible with YouTube playlists.
