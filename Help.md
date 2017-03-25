@@ -22,6 +22,7 @@ Table of Contents (All commands that, at the least give an error message that th
 ~Seemuted
 ~Level
 ~Music
+~dice
 ```
 
 ## **~Explain \<Body\>**
@@ -93,3 +94,6 @@ Table of Contents (All commands that, at the least give an error message that th
 
  ## **~Music**
 > Plays selected music from your queue. Compatible with YouTube playlists.
+
+## **~Coinflip**
+> Flips a coin with a heavy bias to Ouma winning.
