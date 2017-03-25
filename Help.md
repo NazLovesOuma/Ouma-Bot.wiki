@@ -43,3 +43,9 @@
 
 ## **~Dice 1\<~Specified Number\>**
 > Rolls a dice with as many sides as you want. Whether it be 1-10 or 1-2,000,000! Can be used for instances like: "Ok, who wants to sing karaoke first?" "Not me." "Me neither." "Ok, let's let the dice decide. Closest to 100 goes first."
+
+## **~Mystats**
+> Gets info about user's role, join date, and more.
+
+ ## **~Botstats**
+> Likely to be deleted or integrated into ~botinfo subsection.
