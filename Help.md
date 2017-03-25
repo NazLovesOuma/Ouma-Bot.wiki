@@ -49,3 +49,6 @@
 
  ## **~Botstats**
 > Likely to be deleted or integrated into ~botinfo subsection.
+
+ ## **~Trivia**
+> Displays a random trivial fact from a trivia website. 
