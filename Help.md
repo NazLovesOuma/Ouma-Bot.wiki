@@ -35,6 +35,14 @@ Table of Contents (All commands that, at the least give an error message that th
 * ## **~Mystats**
 > Gets info about user's role, join date, and more.
 
+*  ## **~Seemuted**
+> Displays all muted users.
+
+*  ## **~Mute**
+> Mutes a user for you.
+
+
+
 # Game Info
 # Fun
 # Homework Help
@@ -94,11 +102,9 @@ Table of Contents (All commands that, at the least give an error message that th
  ## **~Leaderboard**
 > Leader board is based on characters typed by user.
 
- ## **~Mute**
-> Mutes a user for you.
 
- ## **~Seemuted**
-> Displays all muted users.
+
+
  
 ## **~Level**
 > Displays current level in guild. Tracked by characters typed by user. Also gives number of how many people on same level. Example: "@NazLovesOuma, you are level 24. 8 other users are level 24."
