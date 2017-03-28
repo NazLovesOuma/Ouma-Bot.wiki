@@ -24,15 +24,15 @@ Table of Contents (All commands that, at the least give an error message that th
 ~Music
 ~dice
 ```
-# General Help
+# **General Help**
 
-## **~Botinfo**
+* ## **~Botinfo**
 > ~Botinfo does not help anyone or serve an actual functionality other than crediting creators and *who* Ouma Kokichi is.
 
-## **@\<Mention the bot\>**
+* ## **@\<Mention the bot\>**
 > @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
 
-## **~Mystats**
+* ## **~Mystats**
 > Gets info about user's role, join date, and more.
 
 # Game Info
