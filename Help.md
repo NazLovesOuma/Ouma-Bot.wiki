@@ -25,6 +25,16 @@ Table of Contents (All commands that, at the least give an error message that th
 ~dice
 ```
 # General Help
+
+## **~Botinfo**
+> ~Botinfo does not help anyone or serve an actual functionality other than crediting creators and *who* Ouma Kokichi is.
+
+## **@\<Mention the bot\>**
+> @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
+
+## **~Mystats**
+> Gets info about user's role, join date, and more.
+
 # Game Info
 # Fun
 # Homework Help
@@ -41,8 +51,7 @@ Table of Contents (All commands that, at the least give an error message that th
 ## **~Search \<Website\>**
 > ~Search is used for searching a website while still staying on Discord without the need for opening a new tab. The website link is put in the chat by the bot. Putting in the domain is not required. You can also put in 'Ouma Kokichi Wikia' and his Wikipedia page will show. If you simply put ~search by itself or send in something that does not exist, the bot will give you the appropriate error message.
 
-## **~Botinfo**
-> ~Botinfo does not help anyone or serve an actual functionality other than crediting creators and *who* Ouma Kokichi is.
+
 
 ## **~Love**
 > ~Love generates one of a growing list of lines I made in an array. As of 3-24-17, there are currently only 10. All quotes include an @Mention to the original sender. 
@@ -56,8 +65,7 @@ Table of Contents (All commands that, at the least give an error message that th
 ## **~Melons**
 > Some stupid Façade reference my brother told me to add.
 
-## **@\<Mention the bot\>**
-> @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
+
 
 ## **~Ping**
 > The first usage of lambdas in Ouma's code.
@@ -76,11 +84,9 @@ Table of Contents (All commands that, at the least give an error message that th
 ## **~Dice 1\<~Specified Number\>**
 > Rolls a dice with as many sides as you want. Whether it be 1-10 or 1-2,000,000! Can be used for instances like: "Ok, who wants to sing karaoke first?" "Not me." "Me neither." "Ok, let's let the dice decide. Closest to 100 goes first."
 
-## **~Mystats**
-> Gets info about user's role, join date, and more.
 
- ## **~Botstats**
-> Likely to be deleted or integrated into ~botinfo subsection.
+
+
 
  ## **~Trivia**
 > Displays a random trivial fact from a trivia website. 
