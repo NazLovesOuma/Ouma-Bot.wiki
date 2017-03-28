@@ -71,8 +71,8 @@ Temp text
 * ## **~Coinflip**
 > Flips a coin with a heavy bias to Ouma winning
 
-
-
+* ## **~Bunnies**
+> Displays random bunny picture.
 
 # Homework Help
 # Level System
