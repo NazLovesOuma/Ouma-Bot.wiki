@@ -1,28 +1,5 @@
 ```
-Table of Contents (All commands that, at the least give an error message that they are unusable at this time.)
-~Explain \<Body\>
-~Image \<Search Term\>
-~Search \<Website\>
-~Botinfo
-~Love
-~Hug
-~osu
-~Melons
-@\<Mention the bot\>
-~Ping
-~Execution
-~8ball
-~Avatar
-~Dice 1\<~Specified Number\>
-~Mystats
-~Botstats
-~Trivia
-~Leaderboard
-~Mute
-~Seemuted
-~Level
-~Music
-~dice
+Temp text
 ```
 # **General Help**
 
@@ -35,13 +12,14 @@ Table of Contents (All commands that, at the least give an error message that th
 * ## **~Mystats**
 > Gets info about user's role, join date, and more.
 
+# Music
+
 *  ## **~Seemuted**
 > Displays all muted users.
 
 *  ## **~Mute**
 > Mutes a user for you.
 
-# Music
 # Game Info
 # Fun
 
