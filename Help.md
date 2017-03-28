@@ -50,7 +50,7 @@ All commands assume you are using Ouma's default prfix.
 > ~Love generates one of a growing list of lines I made in an array. As of 3-24-17, there are currently only 10. All quotes include an @Mention to the original sender. 
 
 * ## **~Hug**
-> Gives the sender a hug to lighten their day. Currently, he cannot hug someone other than the original sender.
+> Gives the sender a hug to lighten their day. Can hug 1 person other than the sender if they are @mentioned.
 
 * ## **~Melons**
 > Some stupid Façade reference my brother told me to add.
