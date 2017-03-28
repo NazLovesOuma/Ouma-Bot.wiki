@@ -41,8 +41,7 @@ Table of Contents (All commands that, at the least give an error message that th
 *  ## **~Mute**
 > Mutes a user for you.
 
-
-
+# Music
 # Game Info
 # Fun
 
@@ -63,6 +62,27 @@ Table of Contents (All commands that, at the least give an error message that th
 * ## **~Hug**
 > Gives the sender a hug to lighten their day. Currently, he cannot hug someone other than the original sender.
 
+* ## **~Melons**
+> Some stupid Façade reference my brother told me to add.
+
+* ## **~8ball**
+> Send him an ~8ball and a burning question of yours, and he will give you one of many randomized 8ball responses. 
+
+* ## **~Avatar**
+##### Aliases: ~Pfp
+> Displays the user's *current* profile picture.
+
+*  ## **~Trivia**
+> Displays a random trivial fact from a trivia website. 
+
+* ## **~Dice 1\<~Specified Number\>**
+> Rolls a dice with as many sides as you want. Whether it be 1-10 or 1-2,000,000! Can be used for instances like: "Ok, who wants to sing karaoke first?" "Not me." "Me neither." "Ok, let's let the dice decide. Closest to 100 goes first."
+
+* ## **~Coinflip**
+> Flips a coin with a heavy bias to Ouma winning
+
+
+
 
 # Homework Help
 # Level System
@@ -81,8 +101,7 @@ Table of Contents (All commands that, at the least give an error message that th
 ## **~osu**
 > In the works..
 
-## **~Melons**
-> Some stupid Façade reference my brother told me to add.
+
 
 
 
@@ -93,22 +112,17 @@ Table of Contents (All commands that, at the least give an error message that th
 ##### Aliases: ~Execute
 > Deletes messages from a user or the most recent x number of messages you specified. Cannot delete messages older than 14 days. 3-24-17
 
-## **~8ball**
-> Send him an ~8ball and a burning question of yours, and he will give you one of many randomized 8ball responses. 
-
-## **~Avatar**
-##### Aliases: ~Pfp
-> Displays the user's *current* profile picture.
-
-## **~Dice 1\<~Specified Number\>**
-> Rolls a dice with as many sides as you want. Whether it be 1-10 or 1-2,000,000! Can be used for instances like: "Ok, who wants to sing karaoke first?" "Not me." "Me neither." "Ok, let's let the dice decide. Closest to 100 goes first."
 
 
 
 
 
- ## **~Trivia**
-> Displays a random trivial fact from a trivia website. 
+
+
+
+
+
+
 
  ## **~Leaderboard**
 > Leader board is based on characters typed by user.
@@ -123,5 +137,4 @@ Table of Contents (All commands that, at the least give an error message that th
  ## **~Music**
 > Plays selected music from your queue. Compatible with YouTube playlists.
 
-## **~Coinflip**
-> Flips a coin with a heavy bias to Ouma winning.
+.
