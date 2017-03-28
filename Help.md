@@ -12,7 +12,16 @@ Temp text
 * ## **~Mystats**
 > Gets info about user's role, join date, and more.
 
+* ## **~Execution**
+##### Aliases: ~Execute
+> Deletes messages from a user or the most recent x number of messages you specified. Cannot delete messages older than 14 days. 3-24-17
+
+* ## **~Ping**
+> The first usage of lambdas in Ouma's code.
+
 # Music
+* ## **~Music**
+> Opens Music help menu.
 
 *  ## **~Seemuted**
 > Displays all muted users.
@@ -21,6 +30,9 @@ Temp text
 > Mutes a user for you.
 
 # Game Info
+* ## **~osu**
+> Opens osu! help menu.
+
 # Fun
 
 * ## **~Explain \<Body\>**
@@ -65,54 +77,8 @@ Temp text
 # Homework Help
 # Level System
 
-
-
-
-
-
-
-
-
-
-
-
-## **~osu**
-> In the works..
-
-
-
-
-
-## **~Ping**
-> The first usage of lambdas in Ouma's code.
-
-## **~Execution**
-##### Aliases: ~Execute
-> Deletes messages from a user or the most recent x number of messages you specified. Cannot delete messages older than 14 days. 3-24-17
-
-
-
-
-
-
-
-
-
-
-
-
-
- ## **~Leaderboard**
+* ## **~Leaderboard**
 > Leader board is based on characters typed by user.
-
-
-
-
  
-## **~Level**
+* ## **~Level**
 > Displays current level in guild. Tracked by characters typed by user. Also gives number of how many people on same level. Example: "@NazLovesOuma, you are level 24. 8 other users are level 24."
-
- ## **~Music**
-> Plays selected music from your queue. Compatible with YouTube playlists.
-
-.
