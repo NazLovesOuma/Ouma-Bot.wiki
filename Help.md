@@ -25,6 +25,10 @@ Table of Contents (All commands that, at the least give an error message that th
 ~dice
 ```
 # General Help
+# Game Info
+# Fun
+# Homework Help
+# Level System
 
 ## **~Explain \<Body\>**
 ##### Aliases: ~Define
