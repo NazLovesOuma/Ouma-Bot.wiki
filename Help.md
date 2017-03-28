@@ -24,6 +24,7 @@ Table of Contents (All commands that, at the least give an error message that th
 ~Music
 ~dice
 ```
+###General Help
 
 ## **~Explain \<Body\>**
 ##### Aliases: ~Define
