@@ -23,6 +23,9 @@ All commands assume you are using Ouma's default prfix.
 * ## **~Music**
 > Opens Music help menu.
 
+* ## **~Youtube \<Search Term\>**
+> Searches and posts YouTube URL for what you searched.
+
 *  ## **~Seemuted**
 > Displays all muted users.
 
