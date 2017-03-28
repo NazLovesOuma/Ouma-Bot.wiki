@@ -1,5 +1,5 @@
 ```
-Temp text
+All commands assume you are using Ouma's default prfix.
 ```
 # **General Help**
 
