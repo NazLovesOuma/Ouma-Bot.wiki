@@ -10,7 +10,7 @@ All commands assume you are using Ouma's default prfix.
 > @Mentioning him will prompt him to show you *how* to reach the ~help command. 3-24-17
 
 * ## **~Mystats**
-> Gets info about user's role, join date, and more.
+> Gets info about user name, server nickname, global leader board, guild leader board, server join date, ID, current level, linked accounts, and profile picture.
 
 * ## **~Execution**
 ##### Aliases: ~Execute
